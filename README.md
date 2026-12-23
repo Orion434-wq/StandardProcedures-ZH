@@ -1,13 +1,15 @@
 # Standard Procedures 简体中文汉化补丁
 
-Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补丁。
+Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补丁，当前适配游戏 **1.0.7** 版本。
 
 游戏界面、菜单、物品描述、提示、新闻字幕等英文文本已替换为简体中文。
 
 ## 下载
 
-到本仓库的 **Releases** 页面下载最新版压缩包（`Standard_Procedures_CN_Patch_v1.0.zip`，约 165 MB）。
+到本仓库的 **Releases** 页面下载最新版压缩包（`Standard_Procedures_CN_Patch_v1.0.7.zip`，约 168 MB）。
 仓库正文里只放脚本和说明，不含游戏资源。
+
+> 游戏 1.0.6 的旧版补丁见 Release **v1.0**，新版本请使用 v1.1 / 1.0.7 补丁。
 
 ## 安装
 
@@ -33,21 +35,31 @@ Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补�
 
 | 项目 | 数量 |
 |---|---|
-| 译文条目 | 1563 |
-| 修改的资源文件 | 883（`.res` 629 / `.scn` 191 / `.gdc` 63） |
-| 替换的文本槽位 | 1966 |
-| 未改动文件 | 10474（与原版字节级一致） |
+| 译文条目 | 1575 |
+| 修改的资源文件 | 887（`.res` 629 / `.scn` 195 / `.gdc` 63） |
+| 替换的文本槽位 | 1978 |
+| 未改动文件 | 10524（与原版字节级一致） |
 
 汉化只替换资源包内的文本，不改 exe、不改存档、不联网、不收集任何数据。
-PCK 内全部条目 MD5 校验通过，11357 个条目的路径与顺序不变。
+PCK 内全部条目 MD5 校验通过，11411 个条目的路径与顺序不变。
 
 ### 校验值
 
 | 文件 | MD5 | SHA256 |
 |---|---|---|
-| 原版 `Standard_Procedures.pck` | `5ee4659253f835655db0eb5a4aeed207` | `d53af1f44750ff00cbd704115952dd8deb0a3feafad597d9c4fb5069c3893d09` |
-| 汉化版 `Standard_Procedures.cn.pck` | `c47fbfe3edae3247bed1bfdd97894f71` | `6f33f032b55df3658ae80c35215b7ddd31ff15c5ed3e845d047281589a19d1c1` |
-| 发布包 `Standard_Procedures_CN_Patch_v1.0.zip` | `7e15859c669e26188e8a2d18c67b95ee` | `e01f14dea728c467c30669d6ecfa5fc331a2d9983fdca21c57543b9af09fa91c` |
+| 原版 `Standard_Procedures.pck`（1.0.7） | `8d2cd4d4616911fec9ff95e6c79974fc` | `c80c265fffbca4e8c0b96aae72b3d2cf6b76d243a7c6705664fcd338625cbdf3` |
+| 汉化版 `Standard_Procedures.cn.pck` | `3f366d9d95e01408ad66a7a3f50b57f2` | `68d662a7501c908bc12faf7db27bbdcc098c53b95383695147e0f5dc11bd8924` |
+| 发布包 `Standard_Procedures_CN_Patch_v1.0.7.zip` | `a58101810ed472713a251ebfa0d867f6` | `b995ea61a0e32f69068ca3065f0454797a5f12ecf86a9c2c292366fc6f21c59e` |
+
+## 更新日志
+
+### v1.1（适配游戏 1.0.7）
+- 基于 1.0.7 资源包重新构建：新增 Saiga / RPK-74 武器与弹匣、新设置项（Invert X / Invert Y、Megaphone Feedback / Radio Feedback）、断线提示等 14 条新文本翻译。
+- 1.0.7 改写的 2 段文本（Kit Defender 描述、训练门人质说明）同步更新译文。
+- 共 1575 条译文，887 个资源文件、1978 处文本槽位。
+
+### v1.0（适配游戏 1.0.6）
+- 首个版本：1563 条译文，883 个资源文件。
 
 ## 已知问题
 
@@ -58,7 +70,7 @@ PCK 内全部条目 MD5 校验通过，11357 个条目的路径与顺序不变�
 
 ## 兼容性
 
-- 游戏版本：1.0.6（Godot 4.8 导出，Steam AppID 3585490）
+- 游戏版本：1.0.7（Godot 4.8 导出，Steam AppID 3585490）
 - 系统：Windows
 
 ## 声明
@@ -76,4 +88,4 @@ scripts/一键汉化.bat     安装脚本
 scripts/一键还原.bat     还原脚本
 ```
 
-补丁本体（约 304 MB 的 `.pck`）超过 GitHub 仓库单文件 100 MB 的限制，因此放在 Releases 附件中提供。
+补丁本体（约 306 MB 的 `.pck`）超过 GitHub 仓库单文件 100 MB 的限制，因此放在 Releases 附件中提供。
