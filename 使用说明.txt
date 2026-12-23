@@ -5,7 +5,7 @@
 --------
   一键汉化.bat                 安装汉化补丁（双击即可）
   一键还原.bat                 还原英文原版（双击即可）
-  Standard_Procedures.cn.pck   汉化后的资源包，约 304 MB（补丁本体）
+  Standard_Procedures.cn.pck   汉化后的资源包，约 306 MB（补丁本体，适配游戏 1.0.7）
   使用说明.txt                 本文件
 
 一键汉化
