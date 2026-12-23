@@ -1,1 +1,1 @@
-e01f14dea728c467c30669d6ecfa5fc331a2d9983fdca21c57543b9af09fa91c  Standard_Procedures_CN_Patch_v1.0.zip
+b995ea61a0e32f69068ca3065f0454797a5f12ecf86a9c2c292366fc6f21c59e  Standard_Procedures_CN_Patch_v1.0.7.zip
