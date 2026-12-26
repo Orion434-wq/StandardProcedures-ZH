@@ -1,15 +1,15 @@
 # Standard Procedures 简体中文汉化补丁
 
-Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补丁，当前适配游戏 **1.0.7** 版本。
+Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补丁，当前适配游戏 **1.0.8** 版本。
 
 游戏界面、菜单、物品描述、提示、新闻字幕等英文文本已替换为简体中文。
 
 ## 下载
 
-到本仓库的 **Releases** 页面下载最新版压缩包（`Standard_Procedures_CN_Patch_v1.0.7.zip`，约 168 MB）。
+到本仓库的 **Releases** 页面下载最新版压缩包（`Standard_Procedures_CN_Patch_v1.0.8.zip`，约 168 MB）。
 仓库正文里只放脚本和说明，不含游戏资源。
 
-> 游戏 1.0.6 的旧版补丁见 Release **v1.0**，新版本请使用 v1.1 / 1.0.7 补丁。
+> 历史版本：游戏 1.0.6 用 Release **v1.0**，游戏 1.0.7 用 Release **v1.1**；当前 1.0.8 请使用 **v1.2**（1.0.8 补丁）。
 
 ## 安装
 
@@ -35,10 +35,10 @@ Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补�
 
 | 项目 | 数量 |
 |---|---|
-| 译文条目 | 1575 |
-| 修改的资源文件 | 887（`.res` 629 / `.scn` 195 / `.gdc` 63） |
-| 替换的文本槽位 | 1978 |
-| 未改动文件 | 10524（与原版字节级一致） |
+| 译文条目 | 1578 |
+| 修改的资源文件 | 888（`.res` 629 / `.scn` 195 / `.gdc` 64） |
+| 替换的文本槽位 | 1986 |
+| 未改动文件 | 10523（与原版字节级一致） |
 
 汉化只替换资源包内的文本，不改 exe、不改存档、不联网、不收集任何数据。
 PCK 内全部条目 MD5 校验通过，11411 个条目的路径与顺序不变。
@@ -47,11 +47,16 @@ PCK 内全部条目 MD5 校验通过，11411 个条目的路径与顺序不变�
 
 | 文件 | MD5 | SHA256 |
 |---|---|---|
-| 原版 `Standard_Procedures.pck`（1.0.7） | `8d2cd4d4616911fec9ff95e6c79974fc` | `c80c265fffbca4e8c0b96aae72b3d2cf6b76d243a7c6705664fcd338625cbdf3` |
-| 汉化版 `Standard_Procedures.cn.pck` | `3f366d9d95e01408ad66a7a3f50b57f2` | `68d662a7501c908bc12faf7db27bbdcc098c53b95383695147e0f5dc11bd8924` |
-| 发布包 `Standard_Procedures_CN_Patch_v1.0.7.zip` | `a58101810ed472713a251ebfa0d867f6` | `b995ea61a0e32f69068ca3065f0454797a5f12ecf86a9c2c292366fc6f21c59e` |
+| 原版 `Standard_Procedures.pck`（1.0.8） | `14182e7353dab6ef3404e166786ea3cc` | `429431e6ac378fbae925abf8a4347003e157173dbd836e2e67da13af381a2f5c` |
+| 汉化版 `Standard_Procedures.cn.pck` | `e6b84f7794ac7560a087d110f72dd1d0` | `ba1617a8382989e5b96f039ce91c09d63f3d93bb61474b32b7fa14377ee5d740` |
+| 发布包 `Standard_Procedures_CN_Patch_v1.0.8.zip` | `ad3aac502ef757311a72f614f7a964fc` | `2024d690d04f55f324d677cbe349e85cc08159cbd764e6e6b74c2bb02039fc13` |
 
 ## 更新日志
+
+### v1.2（适配游戏 1.0.8）
+- 基于 1.0.8 资源包重新构建：1.0.8 更新了 37 个文件（35 个 `.gdc` 脚本、`project.binary` 等），联机与反作弊相关提示有新增文本。
+- 新增 4 条译文：自动封禁提示（`%s was auto-banned...`）、踢出成员提示（`Kicked member trying to call method...`）、修改游戏文件警告、陌生人联机提示（带换行版本）。
+- 共 1578 条译文，888 个资源文件、1986 处文本槽位。
 
 ### v1.1（适配游戏 1.0.7）
 - 基于 1.0.7 资源包重新构建：新增 Saiga / RPK-74 武器与弹匣、新设置项（Invert X / Invert Y、Megaphone Feedback / Radio Feedback）、断线提示等 14 条新文本翻译。
@@ -70,7 +75,7 @@ PCK 内全部条目 MD5 校验通过，11411 个条目的路径与顺序不变�
 
 ## 兼容性
 
-- 游戏版本：1.0.7（Godot 4.8 导出，Steam AppID 3585490）
+- 游戏版本：1.0.8（Godot 4.8 导出，Steam AppID 3585490）
 - 系统：Windows
 
 ## 声明
