@@ -19,8 +19,9 @@ if not exist "%GAME_DIR%\Standard_Procedures.pck.orig" (
   exit /b 1
 )
 
-tasklist /FI "IMAGENAME eq Standard_Procedures.exe" /NH 2>nul | find /I "Standard_Procedures.exe" >nul
-if not errorlevel 1 (
+rem A crashed/closed game can leave a 0-thread zombie entry in tasklist, so check real running processes.
+powershell -NoProfile -Command "if (Get-Process -Name 'Standard_Procedures' -ErrorAction SilentlyContinue | Where-Object { $_.Threads.Count -gt 0 }) { exit 1 } else { exit 0 }" >nul 2>nul
+if errorlevel 1 (
   echo [ERROR] The game is running. Close it first and try again.
   echo.
   pause
