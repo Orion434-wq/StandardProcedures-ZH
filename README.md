@@ -1,15 +1,15 @@
 # Standard Procedures 简体中文汉化补丁
 
-Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补丁，当前适配游戏 **1.0.8** 版本。
+Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补丁，当前适配游戏 **1.0.9** 版本。
 
 游戏界面、菜单、物品描述、提示、新闻字幕等英文文本已替换为简体中文。
 
 ## 下载
 
-到本仓库的 **Releases** 页面下载最新版压缩包（`Standard_Procedures_CN_Patch_v1.0.8.zip`，约 168 MB）。
+到本仓库的 **Releases** 页面下载最新版压缩包（`Standard_Procedures_CN_Patch_v1.0.9.zip`，约 168 MB）。
 仓库正文里只放脚本和说明，不含游戏资源。
 
-> 历史版本：游戏 1.0.6 用 Release **v1.0**，游戏 1.0.7 用 Release **v1.1**；当前 1.0.8 请使用 **v1.2**（1.0.8 补丁）。
+> 历史版本：游戏 1.0.6 用 Release **v1.0**，1.0.7 用 **v1.1**，1.0.8 用 **v1.2**；当前 1.0.9 请使用 **v1.3**（1.0.9 补丁）。
 
 ## 安装
 
@@ -47,11 +47,16 @@ PCK 内全部条目 MD5 校验通过，11411 个条目的路径与顺序不变�
 
 | 文件 | MD5 | SHA256 |
 |---|---|---|
-| 原版 `Standard_Procedures.pck`（1.0.8） | `14182e7353dab6ef3404e166786ea3cc` | `429431e6ac378fbae925abf8a4347003e157173dbd836e2e67da13af381a2f5c` |
-| 汉化版 `Standard_Procedures.cn.pck` | `e6b84f7794ac7560a087d110f72dd1d0` | `ba1617a8382989e5b96f039ce91c09d63f3d93bb61474b32b7fa14377ee5d740` |
-| 发布包 `Standard_Procedures_CN_Patch_v1.0.8.zip` | `ad3aac502ef757311a72f614f7a964fc` | `2024d690d04f55f324d677cbe349e85cc08159cbd764e6e6b74c2bb02039fc13` |
+| 原版 `Standard_Procedures.pck`（1.0.9） | `f34fb496b9a4a0d27db956ae56f82f8b` | `b256999261cec8fd315f867d3aac7a3a93fd65f6c74556e9a167dc114d9fb26d` |
+| 汉化版 `Standard_Procedures.cn.pck` | `23d63662f3831d61097cb48cf60359dd` | `fe8736b79ae65733427f3f966add6587f5aed88b33a781dc8433fec619d0c87e` |
+| 发布包 `Standard_Procedures_CN_Patch_v1.0.9.zip` | `8d325dced37bffc0ba1561d4c60616cf` | `f835d445737040ec139e03896962b056993de27e4d572fedad6731a855bfe6ea` |
 
 ## 更新日志
+
+### v1.3（适配游戏 1.0.9）
+- 基于 1.0.9 资源包重新构建：1.0.9 更新了 8 个文件（大厅列表 `lobby_listing` 场景与脚本、大厅列表数据、VIP 模式、联机网络、`humanbone`、`project.binary` 版本号等）。
+- 1.0.9 没有新增用户可见文本，沿用 1578 条译文；新增的 `redeploy num: ` 仅为调试打印，仍保留英文。
+- 共 1578 条译文，888 个资源文件、1986 处文本槽位。
 
 ### v1.2（适配游戏 1.0.8）
 - 基于 1.0.8 资源包重新构建：1.0.8 更新了 37 个文件（35 个 `.gdc` 脚本、`project.binary` 等），联机与反作弊相关提示有新增文本。
@@ -75,7 +80,7 @@ PCK 内全部条目 MD5 校验通过，11411 个条目的路径与顺序不变�
 
 ## 兼容性
 
-- 游戏版本：1.0.8（Godot 4.8 导出，Steam AppID 3585490）
+- 游戏版本：1.0.9（Godot 4.8 导出，Steam AppID 3585490）
 - 系统：Windows
 
 ## 声明
