@@ -9,14 +9,13 @@ Steam 游戏 **Standard Procedures**（AppID 3585490）的简体中文汉化补�
 到本仓库的 **Releases** 页面下载最新版压缩包（`Standard_Procedures_CN_Patch_v1.0.9.zip`，约 168 MB）。
 仓库正文里只放脚本和说明，不含游戏资源。
 
-> 历史版本：游戏 1.0.6 用 Release **v1.0**，1.0.7 用 **v1.1**，1.0.8 用 **v1.2**；当前 1.0.9 请使用 **v1.4**（1.0.9 联机修复版）。
+> 历史版本：游戏 1.0.6 用 Release **v1.0**，1.0.7 用 **v1.1**，1.0.8 用 **v1.2**；当前 1.0.9 请使用 **v1.5**（1.0.9 联机修复版）。
 >
-> ⚠️ **v1.3 存在联机问题**（加入别人房间黑屏、无法加入队伍），请勿再使用，改用 **v1.4**。
-> v1.0 ~ v1.2 同样存在该问题，仅建议单机使用。
+> ⚠️ **v1.3 及更早版本存在联机问题**（加入别人房间黑屏、无法加入队伍），请勿再使用；v1.4 汉化本体与 v1.5 相同，但 `一键汉化.bat` 在游戏退出后偶尔会误报“游戏正在运行中”，建议直接用 **v1.5**。
 
 ## 安装
 
-1. 关闭游戏，确认任务管理器里没有 `Standard_Procedures.exe`。
+1. 关闭游戏。
 2. 解压下载的压缩包。
 3. 双击 `一键汉化.bat`：
    - 脚本默认使用游戏目录 `D:\SteamLibrary\steamapps\common\Standard Procedures`；
@@ -52,9 +51,14 @@ PCK 内全部条目 MD5 校验通过，11411 个条目的路径与顺序不变�
 |---|---|---|
 | 原版 `Standard_Procedures.pck`（1.0.9） | `f34fb496b9a4a0d27db956ae56f82f8b` | `b256999261cec8fd315f867d3aac7a3a93fd65f6c74556e9a167dc114d9fb26d` |
 | 汉化版 `Standard_Procedures.cn.pck` | `68819205a1f43e027245a99e50e3e440` | `3003d58d51d68f35674a4cb2ec28e38fe853f17ecd76608110e4dd6041beb3ac` |
-| 发布包 `Standard_Procedures_CN_Patch_v1.0.9.zip` | `2cb9fd83c680fd26f20ee00bd3168ebc` | `c658e84cb442c4faaf4f74d9574c27e9b660c95196ee528908cb9566249e17d3` |
+| 发布包 `Standard_Procedures_CN_Patch_v1.0.9.zip` | `b0093288aaa5bdb13fa2168ea16fcb65` | `18277e0724d4db9a0c8e559d68d939370cf6627d303330cee83c7bd35dbe66db` |
 
 ## 更新日志
+
+### v1.5（游戏 1.0.9，脚本修复）
+- 修复 `一键汉化.bat` / `一键还原.bat` 误报“The game is running”：游戏异常退出或关闭后，系统进程列表里偶尔会残留一条线程数为 0 的无效记录，旧脚本据此判定游戏仍在运行而拒绝安装。
+- 现改为只检查真正仍在运行的 `Standard_Procedures.exe` 进程；残留记录不再影响安装与还原。
+- 汉化包本体（`Standard_Procedures.cn.pck`）与 v1.4 完全相同（MD5 `68819205a1f43e027245a99e50e3e440`），已装 v1.4 的可不重装。
 
 ### v1.4（游戏 1.0.9 联机修复）
 - **修复联机加入他人房间黑屏、无法加入队伍**：此前把关卡名（`LevelReference.name`）和模式名（`GamemodeReference.name`）译成了中文，而游戏会用它们生成关卡节点名（如 `Street_xxxx` → `街道_xxxx`）以及 Steam 大厅元数据（`level_name` / `mode_name`）。汉化版与原版（或不同汉化版本）玩家同房时，节点路径对不上，`RPC_request_join_team` 等联机调用找不到节点，表现为黑屏、进不了队伍。
